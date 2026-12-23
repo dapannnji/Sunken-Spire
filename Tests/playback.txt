@@ -1,0 +1,2 @@
+C++ playback: 3226 frames at 1440 x 810, median 3.33 ms, p95 3.45 ms, max 6.70 ms.
+All three rooms, six guards, timeout and bridge recall, boss and reset: PASS.
