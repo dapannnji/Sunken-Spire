@@ -2,14 +2,28 @@
 
 一款基于 Unreal Engine 5.7 和 C++ 的 Windows 单人第一人称射击游戏。玩家穿过气闸，搭乘撤离艇，再到深渊王座斩断困住阿特拉斯的三条锁链。
 
+![阿特拉斯在深渊王座现身](docs/v0.32/57-throne.jpg)
+
+[Windows 试玩包与 20 秒动作演示](https://github.com/dapannnji/Sunken-Spire/releases) · [测试记录](docs/v0.32/TESTING.md) · [构建与运行](#在-windows-电脑上运行)
+
+## 深渊军团
+
+双刃兵会从侧翼跑近，盾卫会挡住正面射击。趁敌人抬刀时打中胸前金环，可以打断这一击。来不及瞄准时，横移或冲刺脱离挥斩范围。
+
+| 双刃兵与盾卫 | 盾卫放盾，露出弱点 |
+| --- | --- |
+| ![双足敌人协同逼近](docs/v0.32/148-pair.jpg) | ![盾卫蓄力时的近战预警](docs/v0.32/143-swing.jpg) |
+| **乘艇穿越瀑布** | **检视第一人称武器** |
+| ![撤离艇经过瀑布](docs/v0.32/47-cascade.jpg) | ![武器与手部装甲](docs/v0.32/124-inspect.jpg) |
+
 ## 开源许可
 
 本仓库中小组原创的源代码（包括测试和工具脚本）采用 [MIT 许可证](LICENSE)。授权范围仅限上述代码。游戏素材（包括模型、贴图、音频和其他游戏资源）、Unreal Engine 及第三方内容均不包含在本授权中，使用这些内容须遵守各自的授权条款。
 
 ## 在 Windows 电脑上运行
 
-**已有 0.32 Win64 发行包**  
-完整解压 `Spire-UE57-Legion-v032-Win64.zip`，保留同级的 `Engine` 和 `SunkenUE` 目录。双击 `SunkenUE.exe`，按 Enter 开始下潜，或按 B 进入巨像演练。发行包单独提供，源码中不含该程序。
+**直接试玩**  
+从 [Releases](https://github.com/dapannnji/Sunken-Spire/releases) 下载并完整解压 `Spire-UE57-Legion-v032-Win64.zip`，保留同级的 `Engine` 和 `SunkenUE` 目录。双击 `SunkenUE.exe`，按 Enter 开始下潜，或按 B 进入巨像演练。发行包单独提供，源码中不含该程序。
 
 **从本仓库构建**  
 使用 Windows x64 和支持 DirectX 12 的显卡。安装 Unreal Engine 5.7、Visual Studio 2022 的 C++ 游戏开发工具、Windows SDK 10.0.22621.0 或更新版本，以及 .NET Framework 4.6.2 或更新版本的开发工具包。项目使用引擎内置的 Procedural Mesh Component、Python Editor Script Plugin 和 Editor Scripting Utilities。模型、贴图和音频已包含，无需先运行 Blender 脚本。

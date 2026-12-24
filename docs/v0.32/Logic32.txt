@@ -1,0 +1,110 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.14.46
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+Legion.cpp
+frame 0 distance 11.46 armed 0, delta 14.00, hp 112
+frame 10 distance 10.06 armed 0, delta 14.50, hp 112
+frame 20 distance 8.23 armed 0, delta 15.00, hp 112
+frame 30 distance 6.42 armed 0, delta 15.50, hp 112
+frame 40 distance 5.06 armed 0, delta 16.00, hp 112
+frame 50 distance 4.09 armed 0, delta 16.50, hp 112
+frame 60 distance 3.09 armed 0, delta 17.00, hp 112
+frame 70 distance 2.64 armed 1, delta 17.50, hp 112
+frame 80 distance 2.64 armed 0, delta 0.12, hp 112
+frame 90 distance 2.96 armed 0, delta 0.62, hp 112
+frame 100 distance 9.18 armed 0, delta 14.00, hp 112
+frame 110 distance 8.14 armed 0, delta 14.50, hp 112
+frame 120 distance 6.96 armed 0, delta 15.00, hp 112
+frame 130 distance 5.78 armed 0, delta 15.50, hp 112
+frame 140 distance 4.88 armed 0, delta 16.00, hp 112
+frame 150 distance 4.01 armed 0, delta 16.50, hp 112
+frame 160 distance 3.17 armed 0, delta 17.00, hp 112
+frame 170 distance 2.66 armed 1, delta 17.50, hp 112
+frame 180 distance 2.66 armed 1, delta 18.00, hp 112
+frame 190 distance 2.67 armed 0, delta 0.36, hp 112
+frame 200 distance 6.37 armed 0, delta 14.00, hp 112
+frame 210 distance 5.45 armed 0, delta 14.50, hp 112
+frame 220 distance 4.56 armed 0, delta 15.00, hp 77
+frame 230 distance 3.83 armed 0, delta 15.50, hp 42
+frame 240 distance 3.46 armed 0, delta 16.00, hp 42
+frame 250 distance 2.65 armed 1, delta 16.50, hp 7
+frame 260 distance 2.65 armed 1, delta 17.00, hp 0
+frame 270 distance 2.65 armed 1, delta 17.50, hp 0
+frame 280 distance 2.65 armed 1, delta 18.00, hp 0
+frame 290 distance 2.65 armed 1, delta 18.50, hp 0
+frame 300 distance 9.00 armed 0, delta 14.00, hp 112
+frame 310 distance 7.60 armed 0, delta 14.50, hp 112
+frame 320 distance 5.80 armed 0, delta 15.00, hp 112
+frame 330 distance 4.73 armed 0, delta 15.50, hp 112
+frame 340 distance 3.77 armed 0, delta 16.00, hp 112
+frame 350 distance 3.00 armed 0, delta 16.50, hp 112
+frame 360 distance 4.30 armed 0, delta 17.00, hp 112
+frame 370 distance 5.14 armed 0, delta 17.50, hp 112
+frame 380 distance 4.16 armed 0, delta 18.00, hp 112
+frame 390 distance 3.17 armed 0, delta 18.50, hp 112
+PASS 1983 floor samples 532 steps 338 guards 78 warnings 963 running frames, peak 56 pieces
+Arsenal.cpp
+PASS three viewmodels, tap buffering, recoil settling, inspect cancel, 1.2 s charge, dry swap and resume
+Meridian.cpp
+PASS firing, recoil recovery, shot direction, weak/armored impacts and 145 reload poses
+Ebb.cpp
+PASS 3 receivers, splash, guard bypass, cooldowns, shield, super, 12th meteor, phase cap, 2400 sword anchors.
+Art.cpp
+Hall 1, 52080 triangles, 2662 level paving samples.
+Water 378 x 442 m, 9558 channel vertices, 23040 triangles.
+Hall 2, 49354 triangles, 2662 level paving samples.
+Hall 3, 44770 triangles, 2662 level paving samples.
+Regent armor 78972 visible triangles including mirrored parts.
+Forearm arc 0.911 radians, wrist lift 23.184 m
+PASS 153 meshes, 1091658 source triangles, wing charge, helm variants and 1200 joint connections and 7800 fabric spans.
+Helm.cpp
+PASS menu navigation, draft cancellation, setting bounds, five display layouts and objective bearing
+Pincer.cpp
+PASS paired flank, ferry exclusions, charge interruption, plate loss after repair, 3 defeat poses. Frames 121 / 425 / 933
+Undertow.cpp
+PASS 1296 arena exits, timing, cooldown, cancellation, reload, reward, wave and sweep FX
+Requiem.cpp
+Replay 2 pulses, 22 slams, 28 peak extra pieces
+PASS locked palm, dodge, pulse, jumps, armor stages, death camera and handoff
+Chronicle.cpp
+PASS skip=0, cuts=4, story 55.05s, active 301.04s
+PASS skip=1, cuts=4, story 0.00s, active 301.04s
+Expedition.cpp
+PASS 62 pieces peak, 3416 hits sampled, 16.00s standing charge, 73.00s flight, 5.40s intro, 301.04s finish, 0 revives
+Feedback.cpp
+PASS damage and phase caps, wings, shield, poses, 26 landing events, 71 hostile cues, 4780 active labels (696 core)
+Ferry.cpp
+PASS entry, launch speed, braking, lock, ramp edges, wait, landing, shore continuity.
+Movement.cpp
+PASS movement, jump timing, dash, recall, checkpoints, charge, phase locks, 108000 ticks. Peak scene pieces 62
+Passage.cpp
+Walk, pause, recharge, boarding. 16989 sampled lines, 0 obstructed.
+Run.cpp
+Direct aim
+gate 1 22.02 s kills=12
+gate 2 33.29 s kills=17
+gate 3 53.76 s kills=23
+bridge 1 75.17 s kills=31
+voyage 150.89 s kills=43
+bridge 3 164.83 s kills=48
+link 1 188.38 s health 1800
+link 2 241.65 s health 1200
+link 3 259.68 s health 600
+FINISH 301.04 s, kills=72, recalls=0, ticks=36131
+One intentional miss every eight shots
+gate 1 25.08 s kills=12
+gate 2 38.89 s kills=17
+gate 3 60.43 s kills=23
+bridge 1 81.87 s kills=30
+voyage 157.58 s kills=42
+bridge 3 170.96 s kills=47
+link 1 197.58 s health 1800
+link 2 254.99 s health 1200
+link 3 275.01 s health 600
+FINISH 317.58 s, kills=71, recalls=0, ticks=38116
+Sentinels.cpp
+PASS armor, weak point, repair, split, hunter return, chain reset, all roles, peak effects=17
+Throne.cpp
+PASS 2401 film poses, 28812 armor attachments, both hand anchors, moving camera, hand-off and skip. Peak wrist speed 21.4 m/s.
